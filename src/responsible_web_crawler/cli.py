@@ -9,6 +9,8 @@ from .crawler import Crawler
 from .models import CrawlConfig
 
 
+import utils.transport
+import utils.session
 def build_parser() -> argparse.ArgumentParser:
     parser = argparse.ArgumentParser(
         description="Crawl a bounded set of same-origin HTML pages while respecting robots.txt.",
